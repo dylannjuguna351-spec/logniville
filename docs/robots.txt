@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dylannjuguna351-spec.github.io/logniville/sitemap.xml

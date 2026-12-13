@@ -1,0 +1,224 @@
+[
+  [
+    "terms/",
+    "Terms of service",
+    "Terms for operator accounts, router management and use of the Logniville software.",
+    [
+      [
+        "Who these terms cover",
+        "Logniville is the brand used for this software service. The supplier’s legal name, business address, order details and any negotiated agreement must be confirmed before a paid contract is concluded. These terms cover the software relationship; a customer’s WiFi purchase is a separate transaction with the business selling that access."
+      ],
+      [
+        "Authorised use and accounts",
+        "Create an account only if you can enter the applicable agreement and are authorised to act for the business. Keep account details accurate. Use individual team accounts and the permissions appropriate to each role. Protect passwords, authenticator recovery codes and router credentials. Tell us promptly if you suspect unauthorised access."
+      ],
+      [
+        "Your network remains your responsibility",
+        "Your business supplies its router, internet service, electricity and customer service. You are responsible for applicable licences, upstream resale permissions and lawful operation. Logniville does not supply an internet circuit or claim to be your internet service provider. Verify equipment and RouterOS compatibility before installation."
+      ],
+      [
+        "Router changes and maintenance",
+        "Review an installer and its permissions before importing it. Keep a verified backup and an independent local management method. Router imports are not atomic. Reboots, updates, configuration changes and device controls can interrupt service. Only request changes you are authorised to make, and review the result rather than assuming a request completed successfully."
+      ],
+      [
+        "Customer offers and payments",
+        "You determine your customer packages, prices and clear descriptions of duration, speed, devices and supported allowances. Do not present an unverified payment message as proof of settlement. The applicable payment provider’s terms and transaction evidence also apply. You remain responsible for handling customer service and refund obligations for your WiFi sales."
+      ],
+      [
+        "Platform charges and trials",
+        "The quote or checkout identifies the Logniville feature, amount and applicable period before confirmation. Customer WiFi charges are separate from platform subscriptions, premium tools and payment-processing costs. A trial does not itself authorise recurring debit. Confirm any renewal arrangement in the applicable order; do not assume an old quote remains current."
+      ],
+      [
+        "Use of the software",
+        "Subject to the applicable agreement, you may use the service for your authorised business operations. You retain rights in the information and branding you supply. You permit the processing necessary to provide the requested service. Do not copy or redistribute proprietary software, misuse another tenant’s information or bypass security controls. Third-party software and trademarks keep their respective terms and owners."
+      ],
+      [
+        "Availability and support",
+        "Router observations are evidence of a specific sample, not a guarantee of continuous internet service. Notifications depend on the backend, management path and external delivery provider. No uninterrupted-service guarantee or service credit is offered by this draft. Any service level must be set out in a separate agreement."
+      ],
+      [
+        "Suspension and ending service",
+        "Access may be restricted where necessary to address abuse, security risk, legal requirements or an unpaid agreed charge. Where safe and practicable, the reason and a route to resolve the issue should be provided. Keep your own records and request any available export before closing an account. Legal retention requirements can limit deletion."
+      ],
+      [
+        "Responsibility, rights and disputes",
+        "Each party remains responsible for its own conduct and obligations under applicable law. Nothing here excludes liability or remedies that cannot lawfully be excluded, or limits mandatory consumer and data-protection rights. Contact Logniville first about a software dispute. A governing law, competent forum and any negotiated liability limit must be confirmed in the applicable agreement; this draft does not impose mandatory arbitration."
+      ],
+      [
+        "Updates and contact",
+        "Material policy changes should be communicated before they apply where required by law. Changes do not retrospectively remove accrued statutory rights. Contact logniville@gmail.com with the relevant business and transaction reference, excluding passwords and private keys."
+      ]
+    ]
+  ],
+  [
+    "privacy/",
+    "Privacy notice",
+    "How Logniville and WiFi operators handle account, payment, device and service information.",
+    [
+      [
+        "The roles in a WiFi service",
+        "Logniville handles operator-account, platform-billing, security and support information for its own service. A WiFi business decides how to sell access to its customers and is responsible for the information it controls. Where Logniville processes customer information on that business’s instructions, the applicable processing agreement must define the roles and obligations. Ask the WiFi business about its own privacy notice."
+      ],
+      [
+        "Information used by the service",
+        "Depending on the features used, information can include account names and email addresses, business details, customer usernames, payer phone numbers and payment references, device MAC and IP addresses, reported device names, package and access records, session and traffic counters, router health, audit activity and support messages. If you paste a payment message into a support case, that text is also supplied to the operator."
+      ],
+      [
+        "Security and authentication information",
+        "The service processes password hashes, authenticator-enrolment information, session records and router management credentials needed for its features. Router keys and notification credentials are sensitive. Never send your M-Pesa PIN, password, private key or authenticator code to support. The customer portal does not need your M-Pesa PIN."
+      ],
+      [
+        "Why information is processed",
+        "Information is used to authenticate accounts, provide the requested WiFi management features, verify transactions, enforce package rules, investigate problems, protect the service and meet applicable legal duties. The appropriate lawful basis depends on that purpose, such as performing an agreement, a legal duty, a legitimate interest that does not override protected rights, or consent where required. Optional notification preferences are configurable."
+      ],
+      [
+        "Who can receive information",
+        "Authorised business members can access information within their permissions. Hosting and delivery providers process information necessary for their services. Configured payment providers receive transaction information. If an operator enables Telegram delivery, selected business event summaries are sent to the configured chat. These alerts exclude customer phone numbers, MAC addresses, private support text and terminal output. Recipients remain responsible for protecting information they receive."
+      ],
+      [
+        "Hosting and international processing",
+        "The present service uses infrastructure that can process information outside Kenya. The marketing site may be hosted through GitHub Pages; application frontends use Vercel, and backend hosting and optional Telegram delivery have their own processing locations. A deployment must confirm its providers, contracts and lawful transfer safeguards. This draft is not a claim that a particular transfer arrangement or regulatory registration has been approved."
+      ],
+      [
+        "Retention",
+        "Different records have different purposes and retention periods. Monitoring history is bounded; payment, access, security and support records may need different periods for operations, disputes or legal duties. A business must define its retention instructions, and an executed processing schedule should identify the relevant limits. Do not assume that clearing browser storage deletes server records or that every record shares one retention period."
+      ],
+      [
+        "Your rights",
+        "You may ask about use of your personal data, request access or correction, and exercise objection or deletion rights where the law provides them. Verification of identity and lawful exceptions can apply. Contact the WiFi business for data it controls, or logniville@gmail.com for Logniville account and platform matters. You can also contact Kenya’s Office of the Data Protection Commissioner. See its official rights guidance linked below."
+      ],
+      [
+        "Marketing website",
+        "This static marketing website does not add advertising trackers, analytics scripts or non-essential cookies. Its hosting provider still processes ordinary connection information such as IP addresses and request logs. Following a link to the operator console, Telegram, a payment provider or an email application opens a separate service with its own practices."
+      ],
+      [
+        "Children and sensitive information",
+        "Operators must assess lawful handling of children’s information and any consent or guardian requirements for their own service. Avoid collecting identity documents, private communications or other sensitive information unless needed and lawfully justified. Do not place personal information in public feedback or vulnerability reports."
+      ]
+    ]
+  ],
+  [
+    "acceptable-use/",
+    "Acceptable use policy",
+    "Rules for authorised, lawful use of Logniville and managed networks.",
+    [
+      [
+        "Operate with permission",
+        "Only enrol, inspect or change a router you own or are authorised to manage. Your business must maintain the applicable internet supply agreement, resale permissions and legal authorisations. Give customers a truthful description of the service they buy."
+      ],
+      [
+        "Protect other people and businesses",
+        "Do not attempt to access another tenant, account, router or customer record. Do not share credentials, defeat account controls, impersonate another user or collect personal information without a lawful purpose. Do not publish passwords, private keys or customer payment details."
+      ],
+      [
+        "No harmful or unlawful activity",
+        "Do not use the service to distribute malware, conduct fraud, send abusive spam, disrupt networks, carry out denial-of-service attacks or facilitate unlawful activity. Respect applicable intellectual-property and communications laws. The business operating a network is responsible for its own customer-use rules and lawful enforcement."
+      ],
+      [
+        "Test responsibly",
+        "Use a test business and equipment you control for security or load testing. Written authorisation is required for testing outside that scope. Do not perform destructive tests, intercept another person’s traffic or continue after encountering another user’s private information. Report a suspected vulnerability privately to logniville@gmail.com."
+      ],
+      [
+        "Use controls carefully",
+        "Review package policies and sensitive router changes before confirming them. Do not use unrestricted bulk actions to harass customers or evade payment and access rules. Preserve relevant evidence when reporting an incident, while limiting unnecessary personal information."
+      ],
+      [
+        "Response to abuse",
+        "Logniville may restrict a feature or account where necessary to protect people, the service or comply with law. Reports should include enough information to investigate without sending secrets. Affected operators should receive a route to seek review where safe and legally appropriate."
+      ]
+    ]
+  ],
+  [
+    "refunds/",
+    "Payments and refunds",
+    "Who handles WiFi sales, Logniville platform charges and payment problems.",
+    [
+      [
+        "Identify the seller",
+        "A WiFi package is sold by the business shown on the customer portal. Questions about that connection, package delivery, expiry, coverage or a WiFi refund should go to that business. A Logniville platform subscription, premium feature or points purchase is a different transaction; contact Logniville about that charge."
+      ],
+      [
+        "Before paying",
+        "Read the current package or platform quote, including the amount, duration and relevant limits. Confirm the business, payer number and payment provider. Your M-Pesa PIN belongs only in the official payment prompt. The service can use an external payment partner; a confirmation name can differ from the WiFi business. Review that information before authorising payment."
+      ],
+      [
+        "A prompt is not a completed purchase",
+        "A pending or timed-out prompt is not independent proof of settlement. Check the existing payment status before sending a second request. An SMS pasted into a support case is evidence for investigation, not automatic verification or a guarantee of access."
+      ],
+      [
+        "Paid but not connected",
+        "Use the customer portal’s M-Pesa receipt or saved access options, then Get help if the problem continues. Provide the receipt reference, payer number through the private support route, package and approximate time. The operator should compare the verified transaction and access records before deciding the remedy."
+      ],
+      [
+        "Duplicate, incorrect or failed transactions",
+        "Report a suspected duplicate, incorrect amount or settled payment without the promised service promptly. The seller and payment provider may need to verify what was received and whether a reversal or refund is available. Do not send another payment merely to speed up an investigation."
+      ],
+      [
+        "Refund decisions",
+        "Eligibility depends on the transaction, the service supplied, applicable agreed terms and mandatory law. This policy does not make all payments non-refundable and does not remove statutory remedies. Any approved refund should follow the authorised seller or payment-provider route to an appropriately verified recipient. No universal processing time or guaranteed reversal is promised by this draft."
+      ],
+      [
+        "Platform payments and contact",
+        "For a Logniville platform-charge question, email logniville@gmail.com with the business name, receipt reference, charge description and time. Exclude your PIN, password and private keys. Future price changes do not settle an existing dispute or remove an accrued legal right."
+      ]
+    ]
+  ],
+  [
+    "cookies/",
+    "Cookies and browser storage",
+    "What this website and the linked Logniville applications store in your browser.",
+    [
+      [
+        "This marketing website",
+        "The static marketing site uses no advertising cookies, third-party analytics scripts or tracking pixels. Its menu uses temporary in-page state. The hosting provider can still process connection information and logs needed to deliver the website."
+      ],
+      [
+        "The operator and customer applications",
+        "The linked applications use functional browser storage for the features you choose. Examples include temporary sign-in state, a private customer-account session token, payment tracking capabilities, voucher recovery information, support-case tracking and unsaved appearance previews. Some guest-payment recovery information can remain until you clear storage or the application removes it."
+      ],
+      [
+        "Controlling storage",
+        "You can inspect or clear website data through your browser settings. Clearing recovery information may mean you need your receipt or voucher again. Sign out of an account to invalidate its server session; simply clearing a browser does not necessarily remove server-side records."
+      ],
+      [
+        "Third-party destinations",
+        "Opening a payment service, Telegram, the operator console or your email application can involve different storage and privacy settings. This page does not control those services. If non-essential tracking is introduced on this website, the policy and any required consent controls must be updated before it is activated."
+      ]
+    ]
+  ],
+  [
+    "data-processing/",
+    "Data-processing schedule",
+    "A proposed processing schedule for a WiFi business using Logniville.",
+    [
+      [
+        "Purpose and status",
+        "This schedule is a draft for a business processing agreement, not an executed agreement. Before use, the parties must identify the contracting entities, the controller’s instructions, approved providers, relevant locations, retention limits and lawful transfer arrangements. A signed or otherwise valid agreement takes precedence over this draft."
+      ],
+      [
+        "Scope of processing",
+        "Subject to the agreed instructions, the service processes account, payment-reference, access, device, session, router-observation, audit and support information to operate the requested WiFi management features. The business determines the customers and network activities within its control. Unnecessary sensitive information should not be supplied."
+      ],
+      [
+        "Instructions and confidentiality",
+        "Processing should be limited to documented, lawful instructions and necessary legal duties. People with access should be bound by appropriate confidentiality obligations and receive only the access needed for their work. Operators must use individual accounts, maintain permissions and remove access when no longer authorised."
+      ],
+      [
+        "Technical and organisational measures",
+        "The processing agreement should specify the relevant access controls, credential protection, trusted management connection, change authorisation, logging, backup and incident procedures. Product controls support security but do not by themselves establish legal compliance or eliminate operational risk."
+      ],
+      [
+        "Providers and locations",
+        "An approved provider and location list should cover hosting, support, payments and optional notification services, including any international processing. The contract must state the authorisation process for changes and any required safeguards. Do not treat the presence of a vendor name on this website as approval of a particular transfer mechanism."
+      ],
+      [
+        "Requests and incidents",
+        "The parties should cooperate on valid data-subject requests, corrections, deletion instructions, security incidents and legally required notifications. Verification and lawful exceptions apply. Incident notices should be made through a secure channel without unnecessary personal data and within the periods required by the applicable agreement and law."
+      ],
+      [
+        "Return, deletion and review",
+        "At the end of the service, the agreement should specify available export, return and deletion arrangements and any lawful retention exceptions. It should also establish proportionate evidence and review rights. Contact Logniville to complete the schedule for your deployment before treating it as contractually settled."
+      ]
+    ]
+  ]
+]

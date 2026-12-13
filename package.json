@@ -1,0 +1,12 @@
+{
+  "name": "logniville-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/site.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

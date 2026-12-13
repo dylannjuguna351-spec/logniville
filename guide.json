@@ -1,0 +1,327 @@
+[
+  {
+    "title": "Open a live Control Room",
+    "route": "Operator console → Network Control Room",
+    "image": "overview-summary.png",
+    "why": "Use the Control Room to see one router and take the actions your business role allows. Start with the correct business and router.",
+    "steps": [
+      "Sign in with your operator password and authenticator code. Keep your recovery codes private and separate from your password.",
+      "Choose Network Control Room. Pick the router by its readable name at the top.",
+      "Wait for the connection screen to finish. The main view opens when trusted telemetry is current. If recovery is offered, use Connection & access.",
+      "Read the sample time and connection details before making a decision. Use Refresh or Sample now when available."
+    ],
+    "check": "The selected router is correct and Telemetry current appears with a recent sample time.",
+    "note": "These screenshots show the real application connected to an isolated training API. Names, measurements and customers are seeded examples, not production evidence. A current management sample does not by itself prove that every customer has internet."
+  },
+  {
+    "title": "Read the overview",
+    "route": "Overview → Summary",
+    "image": "overview-summary.png",
+    "why": "The summary gives you a quick health check before you investigate a customer complaint.",
+    "steps": [
+      "Check CPU, memory and storage. A short CPU spike is different from sustained high use.",
+      "Read router uptime. A sudden shorter uptime can indicate a restart; it does not tell you why it restarted.",
+      "Select an interface in Interface traffic. Receive and transmit are measured from the router’s perspective.",
+      "Use Find a customer, Manage speed limits, Network settings or Test connectivity to move to the relevant task."
+    ],
+    "check": "The interface and units match the question you are investigating. Check the sample time again after reconnecting.",
+    "note": "Example: traffic received on the internet-facing port usually flows toward customers; traffic transmitted on that port usually flows toward the internet. Do not sum WAN and LAN ports as if they were independent customer usage."
+  },
+  {
+    "title": "Understand the observed network",
+    "route": "Overview → Network map",
+    "image": "overview-network-map.png",
+    "why": "The network map groups router interfaces, authenticated sessions, address leases and observed neighbours.",
+    "steps": [
+      "Open Network map and expand the group you need.",
+      "Compare a customer’s MAC address and IP address across the lease and HotSpot records.",
+      "Use the device hostname as a helpful label when the router reports it. It may be missing or chosen by the customer.",
+      "Return to the account or session view to inspect access rights separately from network presence."
+    ],
+    "check": "You can explain which observed record identifies the visible device and how recently it was seen.",
+    "note": "A DHCP lease can remain after a device leaves. NAT or tethering can hide several devices behind one visible client. The map does not prove the identity or exact count of hidden phones."
+  },
+  {
+    "title": "Review daily usage",
+    "route": "Overview → Usage history",
+    "image": "overview-usage-history.png",
+    "why": "Usage history helps compare sampled traffic and load across days. It is separate from billing.",
+    "steps": [
+      "Choose the time range and one interface.",
+      "Read daily received bytes, sent bytes, observed hours and peak sampled CPU.",
+      "Use Previous and Next to move through seven daily records per page. Dates and day names are shown in East Africa Time.",
+      "Use Export CSV for your own comparison, keeping the selected range and interface in your notes."
+    ],
+    "check": "Compare a full day with another full day, or explicitly note that a day has only a few observed hours.",
+    "note": "Gaps and counter resets are excluded rather than counted as zero. History retains sampled interface deltas for 90 days. It is not guaranteed complete WAN consumption or an invoice calculation."
+  },
+  {
+    "title": "Find a customer account",
+    "route": "Customers → Accounts & access",
+    "image": "customers-accounts-access.png",
+    "why": "Use customer accounts to investigate package access without confusing an unexpired package with a live connection.",
+    "steps": [
+      "Search by a known readable name, IP address, MAC address or other offered search field.",
+      "Check the package, access state and expiry time.",
+      "Open the customer details to compare the device, recent session usage and router observations.",
+      "Use the numbered table and Previous or Next when more records are available. Clear a search before concluding that a customer is missing."
+    ],
+    "check": "The customer record, router and device match the person asking for help.",
+    "note": "Currently active relies on recent trusted router observations. An enabled or unexpired account can be disconnected. A saved account alone is not evidence that someone is using WiFi now."
+  },
+  {
+    "title": "Check sessions and device names",
+    "route": "Customers → Sessions & devices",
+    "image": "customers-sessions-devices.png",
+    "why": "Compare authenticated sessions with DHCP devices to understand who the router can currently observe.",
+    "steps": [
+      "Open Sessions & devices and inspect the current session and lease lists.",
+      "Match the MAC and IP; a reported computer or phone name can help distinguish similar entries.",
+      "Check the observation time before saying the device is online or offline.",
+      "Read byte counters with the direction described on screen. A router’s received bytes are traffic entering the router from that session."
+    ],
+    "check": "A recent authenticated session supports current access; a lease by itself supports only an address assignment.",
+    "note": "Counters can restart with a new session or router reset. Missing counters must not be treated as verified zero use. Wired clients are visible when they appear in the router’s supported observations; hidden tethered clients may not be individually identifiable."
+  },
+  {
+    "title": "Block or unblock a device",
+    "route": "Customers → Device blocks",
+    "image": "customers-device-blocks.png",
+    "why": "Device blocking is an operator control for a specific visible MAC address on the selected router.",
+    "steps": [
+      "Search the device directory, then select the exact device. Verify the MAC before continuing.",
+      "Choose Block device and follow the confirmation and operations PIN prompts offered by your role.",
+      "Check the action result and router enforcement state; a saved server policy and router execution are separate steps.",
+      "To restore access, choose Unblock for the existing block and verify the latest result."
+    ],
+    "check": "The server policy and router result agree. Then check whether the customer has a valid, enabled access entitlement.",
+    "note": "Unblocking does not renew an expired package or reactivate a suspended account. Automatic reconnection should restore valid access when possible; the customer portal Reconnect action remains a fallback. A changed private MAC may represent a new visible device."
+  },
+  {
+    "title": "Follow actions and approvals",
+    "route": "Customers → Action results and Approvals & recovery",
+    "image": "customers-action-results.png",
+    "why": "A button click starts a request. Use its result to learn whether the router actually accepted it.",
+    "steps": [
+      "Open Action results after a customer operation.",
+      "Check queued, running, completed or failed status and the safe explanation.",
+      "If approval is needed, open Approvals & recovery and let an authorised business member review it.",
+      "For an expired preview or changed state, read current data and create a fresh request rather than repeatedly submitting the old one."
+    ],
+    "check": "The final receipt matches the intended customer and action. If it failed, record the time and safe error for support.",
+    "note": "Do not share operations PINs or reuse another member’s session. A pending job is not a successful change. Repeating a write without checking its first result can create confusion."
+  },
+  {
+    "title": "Read and change network settings",
+    "route": "Network → Settings",
+    "image": "network-settings.png",
+    "why": "Read current settings before changing them. Keep local access available when a change could affect connectivity.",
+    "steps": [
+      "Open Settings and request Read settings when available.",
+      "If the module is missing, use its installer with an existing MikroTik administrator and follow the installation receipt.",
+      "Choose the supported change, inspect its preview and confirm the exact target.",
+      "Supply the required PIN and acknowledgement. Wait for the result, then read settings again."
+    ],
+    "check": "A fresh read shows the intended setting and the management connection still works.",
+    "note": "The worker compares the current configuration with the preview. A conflict means another change occurred; refresh and review again. Do not bypass that check or assume a downloaded installer has been applied."
+  },
+  {
+    "title": "Investigate ports and security",
+    "route": "Network → Port traffic & events and Security review",
+    "image": "network-port-traffic-events.png",
+    "why": "Use interface observations and security checks to narrow a fault before changing the router.",
+    "steps": [
+      "Select the interface relevant to the complaint and read its running state and traffic.",
+      "Compare the port state with the configured uplink; an unused LAN port being down is normal.",
+      "Open Security review and inspect each reported finding in context.",
+      "Use the relevant protected setup or change workflow if a correction is needed, then collect a new observation."
+    ],
+    "check": "The interface, router and timestamp are right, and any claimed correction is confirmed by a new read.",
+    "note": "Security review is an operational aid, not an independent penetration test or a certification. Router management can remain reachable even while a customer-facing service is failing."
+  },
+  {
+    "title": "Manage speed limits",
+    "route": "Bandwidth → Queues & limits",
+    "image": "bandwidth-queues-limits.png",
+    "why": "Router queues and customer package limits serve different purposes. Choose the scope before making a change.",
+    "steps": [
+      "Open Queues & limits and read the current queue information.",
+      "Identify the target and whether it is a manual router rule or a package-generated rule.",
+      "Use the supported preview and protected change process; avoid creating a second rule for the same target by accident.",
+      "Read the queue again after completion and verify traffic with a known client."
+    ],
+    "check": "The limit applies to the intended target. Account for the internet link’s actual capacity when testing.",
+    "note": "A configured maximum is a cap, not a guaranteed speed. A 10 Mbps package cannot deliver 10 Mbps when the upstream connection or signal is slower. Package controls are configured in Packages outside the Control Room."
+  },
+  {
+    "title": "Inspect traffic and advanced QoS",
+    "route": "Bandwidth → Traffic inspection and Advanced QoS",
+    "image": "bandwidth-advanced-qos.png",
+    "why": "Advanced bandwidth tools need a clear goal and a current read. Keep the existing working configuration recorded.",
+    "steps": [
+      "Use Traffic inspection to examine the supported current evidence.",
+      "Open Advanced QoS only when you know the service or traffic you want to prioritise.",
+      "Read the proposed targets and limits in the preview before authorising a write.",
+      "Test one change at a time and compare fresh traffic observations afterwards."
+    ],
+    "check": "You can describe the expected effect and show evidence that it occurred without disrupting other customers.",
+    "note": "Do not infer complete application identity from a single address or traffic sample. Encrypted traffic and NAT limit what can be observed. If a required module or permission is missing, install or authorise that module through the intended setup flow."
+  },
+  {
+    "title": "Test a connection",
+    "route": "Tools → Ping & traceroute",
+    "image": "tools-ping-traceroute.png",
+    "why": "Run diagnostic tests from the router’s point of view to distinguish a customer issue from an upstream issue.",
+    "steps": [
+      "Open Ping & traceroute and enter an allowed destination.",
+      "Run the chosen diagnostic and wait for its result.",
+      "Compare reachability, round-trip times and loss. For traceroute, inspect the hops that actually reply.",
+      "Repeat with a second appropriate destination before concluding that the internet is down."
+    ],
+    "check": "Keep the destination, router name and test time with the result so another operator can reproduce it.",
+    "note": "Some networks block ping or do not answer traceroute. A silent hop does not prove a broken link. These tools must not be used to scan systems you do not have permission to test."
+  },
+  {
+    "title": "Use terminal access carefully",
+    "route": "Tools → Terminal",
+    "image": "tools-terminal.png",
+    "why": "The terminal is for authorised router administration, not everyday customer reconnection.",
+    "steps": [
+      "Check the selected router and your business role.",
+      "Unlock the protected terminal with your own operations PIN when requested.",
+      "Read the command and its target before sending it. Avoid pasting commands from an unknown source.",
+      "End the session when finished and keep output containing secrets out of chats or screenshots."
+    ],
+    "check": "The command ran on the intended router and any configuration change has been independently read back.",
+    "note": "A changed saved router identity must be investigated, not blindly accepted. Terminal commands can interrupt service. Prefer the typed, previewed workflows for routine supported operations."
+  },
+  {
+    "title": "Back up and restart a router",
+    "route": "Tools → Backups & maintenance",
+    "image": "tools-backups-maintenance.png",
+    "why": "Collect a fresh system read before maintenance. Existing routers may need the maintenance module installed once.",
+    "steps": [
+      "Read the system and check module readiness, trusted connection and server write status.",
+      "Create the supported backup or export first when appropriate. Router backups stay on the router; a protected export download is consumed once.",
+      "An owner can choose Restart router, type the router name and review the restart preview.",
+      "Only confirm the protected final action when the interruption is acceptable. Watch for recovery and verify fresh uptime afterwards."
+    ],
+    "check": "A finished receipt and a new system read show the outcome. Reconnecting management alone is not a full customer internet test.",
+    "note": "Restart briefly disconnects all customers. Missing module access or disabled server writes must be resolved through authorised setup. Restore and reset remain disabled. The guide’s training audit did not reboot a production router."
+  },
+  {
+    "title": "Set up projects and integrations",
+    "route": "Tools → Projects & automation; Fleet → Integrations",
+    "image": "tools-projects-automation.png",
+    "why": "Use integrations for a specific operational need and keep their credentials private.",
+    "steps": [
+      "Choose the relevant project or integration and read its supported scope.",
+      "Review the target, permissions and any installer before enabling it.",
+      "Use a separate credential with only the required access where the workflow supports it.",
+      "Verify the result in the receiving service and disable credentials that are no longer needed."
+    ],
+    "check": "The integration receives only the intended data from the correct router or business.",
+    "note": "Prometheus/Grafana, SNMPv3, syslog and home-lab options depend on the module and external collector setup. Seeing an integration card does not mean its external collector has been installed or tested."
+  },
+  {
+    "title": "Watch fleet health and alerts",
+    "route": "Fleet → All routers and Alerts",
+    "image": "fleet-all-routers.png",
+    "why": "The fleet view helps you find a router that needs attention without opening every router individually.",
+    "steps": [
+      "Open All routers and compare each router’s latest status and observation time.",
+      "Select the affected router for its detailed current view.",
+      "Open Alerts, review the condition and use the numbered records and paging controls when records span pages.",
+      "After correcting a fault, collect fresh evidence rather than dismissing it based only on an old sample."
+    ],
+    "check": "The affected router has fresh data and the condition has cleared or has an explained cause.",
+    "note": "SSH telemetry, WireGuard, HotSpot and RADIUS are different checks. An SSH warning is not automatically a billing failure. “No active alerts” means no alerts in that view, not a guarantee that every service is healthy."
+  },
+  {
+    "title": "Keep monitoring active in the background",
+    "route": "Fleet → Monitoring schedule",
+    "image": "fleet-monitoring-schedule.png",
+    "why": "Browser sampling stops when the browser is closed. A server-side schedule supports ongoing SSH observations.",
+    "steps": [
+      "Choose a sensible sampling interval and enable the schedule for the router.",
+      "Review quiet windows and the time zone shown by that control. Do not assume it uses the EAT display zone.",
+      "Save with the required role and trust checks, then confirm the next run and latest result.",
+      "When saving Telegram preferences, leave Ensure background SSH monitoring checked if you want a missing schedule created at two-minute intervals."
+    ],
+    "check": "A later sample arrives without keeping the Control Room tab open.",
+    "note": "Saving notifications preserves an existing schedule’s interval and quiet window. The current deployment permits up to eight active scheduled routers per business. A quiet window intentionally pauses the relevant monitoring signals; the server must be running to observe and deliver alerts."
+  },
+  {
+    "title": "Connect Telegram securely",
+    "route": "Fleet → Notifications → Destination & access",
+    "image": "fleet-notifications.png",
+    "why": "Telegram is optional. Send operational summaries only to a destination approved by the business.",
+    "steps": [
+      "In Telegram, open the verified @BotFather account. Use /newbot and keep the returned bot token private.",
+      "Open your new bot and send /start. For a group, add the bot to the approved group and send a message there.",
+      "Obtain the numeric chat ID from a trusted administrator or the official Telegram Bot API getUpdates response using a private tool. Avoid websites that ask for your bot token.",
+      "Enter the token and chat ID in Logniville, choose events, enable delivery, enter your operations PIN and acknowledge the destination.",
+      "Save preferences. Enter a fresh PIN and acknowledgement if required, choose Send test to saved chat and inspect Delivery history and the actual chat."
+    ],
+    "check": "The intended chat receives the test and the saved delivery receipt says sent.",
+    "note": "A group ID is often negative. A bot cannot start a private conversation before the person starts it. Rotate a leaked token using BotFather and replace it here. The application does not expose a saved token back to the browser."
+  },
+  {
+    "title": "Choose events and several packages",
+    "route": "Fleet → Notifications → Choose events",
+    "image": "notification-events.png",
+    "why": "Choose a short useful event list so important alerts remain noticeable.",
+    "steps": [
+      "Select Router unreachable, Router reachable again and Restart detected when you want connection-change alerts.",
+      "Add relevant uplink, CPU, memory, storage, payment, checkout, support, device-block or maintenance-failure events.",
+      "For Chosen packages purchased, choose All packages or Choose packages. In the latter mode, tick several packages; search or page through the list and review the selected count.",
+      "Save using your PIN and destination acknowledgement, then check delivery receipts when a matching event occurs."
+    ],
+    "check": "The saved event choices and package selection match your business goal. Existing channels keep their previous choices until you edit them.",
+    "note": "Example: watch one-hour and daily passes while leaving other package purchases out. Customer payment recorded, if selected, still covers all payments independently of that package filter. Private messages, phone numbers, MAC addresses, passwords and terminal output are excluded from notification summaries."
+  },
+  {
+    "title": "Understand outage and recovery notices",
+    "route": "Fleet → Notifications → Delivery history",
+    "image": "fleet-alerts.png",
+    "why": "Availability notices describe evidence. They cannot identify a physical power cut with certainty.",
+    "steps": [
+      "An authenticated WireGuard handshake remains recent for three minutes; verified SSH evidence has a 90-second freshness window.",
+      "After fresh management proof expires, repeated failed checks must persist for at least another minute before an unreachable event is queued. Background checks run about once a minute.",
+      "A fresh proof after an observed outage queues recovery. A fresh uptime reading with a changed boot time can separately indicate a restart.",
+      "Check the router and customer internet after recovery. Inspect delivery history for pending, sent or failed receipts."
+    ],
+    "check": "Expect a delay of several minutes, not an instant power sensor. Brief outages may be deliberately suppressed.",
+    "note": "High memory starts at 85% and clears at 75%; low free storage starts at 10% and clears at 15%. Uplink alerts use the configured uplink only. Failed delivery retries up to eight attempts with backoff; an uncertain network acknowledgement can cause a duplicate. If Logniville itself is offline it cannot send alerts until it returns."
+  },
+  {
+    "title": "Create packages and support returning customers",
+    "route": "Packages; customer WiFi portal",
+    "image": "customer-portal-mobile.png",
+    "why": "Use a simple package for a straightforward offer. Use advanced creation when you need the additional supported rules.",
+    "steps": [
+      "Enter a clear name, price and duration. Set the permitted simultaneous and registered-device limits using the available controls.",
+      "Choose speed units in kbps, Mbps or Gbps. For a supported data cap, choose MB or GB rather than typing a decimal conversion.",
+      "Review the offer summary and speed visibility. Customers see Unlimited WiFi unless you choose to display the configured speed.",
+      "Preview the mobile customer portal and choose the business template. Sign-in, QR, voucher and M-Pesa actions are at the top.",
+      "Customers can create a WiFi account for this business, then sign in on return. Creating an account does not grant internet access; a valid pass is still required."
+    ],
+    "check": "Test a paid or authorised test entitlement on the intended router and verify its expiry, device and bandwidth rules.",
+    "note": "Customer accounts are separate from operator accounts. Purchases made while signed in can appear in that identity’s pass list; older anonymous purchases are not automatically claimed. The customer session is tied to the issuing router even though the identity belongs to the business."
+  },
+  {
+    "title": "Troubleshoot without guessing",
+    "route": "Use the relevant view and latest receipt",
+    "image": "connection-access.png",
+    "why": "Start with the exact router, time and action. This is faster than repeating clicks without checking evidence.",
+    "steps": [
+      "Stuck connecting: verify the selected router, management tunnel, trusted SSH identity and module readiness. Use connection recovery and check the newest server result.",
+      "Authentication required: sign in again using the normal password and authenticator flow. Do not copy someone else’s browser token.",
+      "A preview changed or expired: read current settings and prepare a new preview. Missing maintenance access: perform the one-time administrator install and verify it.",
+      "No Telegram message: check saved event selection, enabled channel, chat ID, bot membership, quiet window and delivery history.",
+      "Customer still offline after unblock: verify the final enforcement result, valid package, account state and current session; use customer Reconnect as a fallback."
+    ],
+    "check": "For support, record the business/router name, EAT time, action and safe error. Redact passwords, tokens, PINs, keys and personal payment details.",
+    "note": "If the backend, upstream network or router is unavailable, a loading screen cannot repair the physical link. Maintain a local recovery method and independent infrastructure monitoring for the Logniville server itself."
+  }
+]
