@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "build": "node build.mjs",
-    "test": "node tests/site.test.mjs"
+    "test": "node tests/site.test.mjs",
+    "test:deploy": "node tests/deployment.test.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": "24.x"
   }
 }
